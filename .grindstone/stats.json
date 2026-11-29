@@ -1150,22 +1150,54 @@
       "title": "Two Sum II - Input Array Is Sorted"
     },
     "valid-anagram": {
-      "id": "242",
-      "title": "Valid Anagram",
-      "slug": "valid-anagram",
       "difficulty": "Easy",
+      "firstSolved": 1795975276000,
+      "id": "242",
+      "langs": {
+        "cpp": {
+          "file": "valid-anagram.cpp",
+          "hash": "c39367a2653867c8cbd9ea39e3e505a6b3a93748375d5aa9e9b393bf613746cb",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1795975276000,
+      "path": "0242-valid-anagram",
+      "slug": "valid-anagram",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.8 MB",
+          "memoryPct": 18.705499999999994,
+          "runtime": "3 ms",
+          "runtimePct": 43.574099999999994,
+          "submissionId": 2205983659,
+          "ts": 1795975276000
+        }
+      ],
       "tags": [
         "Hash Table",
         "String",
         "Sorting"
       ],
-      "path": "0242-valid-anagram",
-      "firstSolved": 1795975276000,
-      "lastSolved": 1795975276000,
+      "title": "Valid Anagram"
+    },
+    "two-sum": {
+      "id": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "path": "0001-two-sum",
+      "firstSolved": 1795975749000,
+      "lastSolved": 1795975749000,
       "langs": {
         "cpp": {
-          "hash": "c39367a2653867c8cbd9ea39e3e505a6b3a93748375d5aa9e9b393bf613746cb",
-          "file": "valid-anagram.cpp",
+          "hash": "0bb2a4c2311a986b9f7da2a9a6c624a521fc6bab8804b15f3b0fc18a3e48d6ed",
+          "file": "two-sum.cpp",
           "label": "C++"
         }
       },
@@ -1173,12 +1205,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "3 ms",
-          "memory": "9.8 MB",
-          "runtimePct": 43.574099999999994,
-          "memoryPct": 18.705499999999994,
-          "ts": 1795975276000,
-          "submissionId": 2205983659
+          "runtime": "1 ms",
+          "memory": "15.1 MB",
+          "runtimePct": 92.283,
+          "memoryPct": 11.408900000000031,
+          "ts": 1795975749000,
+          "submissionId": 2205988645
         }
       ]
     }
@@ -1191,6 +1223,6 @@
     "2026-11-26": 4,
     "2026-11-27": 1,
     "2026-11-28": 5,
-    "2026-11-29": 4
+    "2026-11-29": 5
   }
 }
