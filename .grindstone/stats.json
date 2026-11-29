@@ -228,6 +228,39 @@
       ],
       "title": "Container With Most Water"
     },
+    "contains-duplicate": {
+      "difficulty": "Easy",
+      "firstSolved": 1795972262000,
+      "id": "217",
+      "langs": {
+        "cpp": {
+          "file": "contains-duplicate.cpp",
+          "hash": "564bcaf4b6373f1339fbf955abdb1d042564ada4a0e234d70ba744e93a08127c",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1795972262000,
+      "path": "0217-contains-duplicate",
+      "slug": "contains-duplicate",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "112.9 MB",
+          "memoryPct": 34.461200000000204,
+          "runtime": "86 ms",
+          "runtimePct": 36.41250000000004,
+          "submissionId": 2205951992,
+          "ts": 1795972262000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "title": "Contains Duplicate"
+    },
     "find-all-numbers-disappeared-in-an-array": {
       "difficulty": "Easy",
       "firstSolved": 1795341624000,
@@ -1116,23 +1149,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "contains-duplicate": {
-      "id": "217",
-      "title": "Contains Duplicate",
-      "slug": "contains-duplicate",
+    "valid-anagram": {
+      "id": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
       "difficulty": "Easy",
       "tags": [
-        "Array",
         "Hash Table",
+        "String",
         "Sorting"
       ],
-      "path": "0217-contains-duplicate",
-      "firstSolved": 1795972262000,
-      "lastSolved": 1795972262000,
+      "path": "0242-valid-anagram",
+      "firstSolved": 1795975276000,
+      "lastSolved": 1795975276000,
       "langs": {
         "cpp": {
-          "hash": "564bcaf4b6373f1339fbf955abdb1d042564ada4a0e234d70ba744e93a08127c",
-          "file": "contains-duplicate.cpp",
+          "hash": "c39367a2653867c8cbd9ea39e3e505a6b3a93748375d5aa9e9b393bf613746cb",
+          "file": "valid-anagram.cpp",
           "label": "C++"
         }
       },
@@ -1140,12 +1173,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "86 ms",
-          "memory": "112.9 MB",
-          "runtimePct": 36.41250000000004,
-          "memoryPct": 34.461200000000204,
-          "ts": 1795972262000,
-          "submissionId": 2205951992
+          "runtime": "3 ms",
+          "memory": "9.8 MB",
+          "runtimePct": 43.574099999999994,
+          "memoryPct": 18.705499999999994,
+          "ts": 1795975276000,
+          "submissionId": 2205983659
         }
       ]
     }
@@ -1158,6 +1191,6 @@
     "2026-11-26": 4,
     "2026-11-27": 1,
     "2026-11-28": 5,
-    "2026-11-29": 3
+    "2026-11-29": 4
   }
 }
