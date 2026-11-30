@@ -1082,6 +1082,42 @@
       ],
       "title": "Shuffle the Array"
     },
+    "sort-characters-by-frequency": {
+      "difficulty": "Medium",
+      "firstSolved": 1796045164000,
+      "id": "451",
+      "langs": {
+        "cpp": {
+          "file": "sort-characters-by-frequency.cpp",
+          "hash": "99fc119b693b958df5c568edcd4cd38c286aa839601c7375649f1c3fdf6a3e17",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796045164000,
+      "path": "0451-sort-characters-by-frequency",
+      "slug": "sort-characters-by-frequency",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "17.4 MB",
+          "memoryPct": 5.160700000000047,
+          "runtime": "7 ms",
+          "runtimePct": 20.869899999999994,
+          "submissionId": 2206475073,
+          "ts": 1796045164000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting"
+      ],
+      "title": "Sort Characters By Frequency"
+    },
     "sort-colors": {
       "difficulty": "Medium",
       "firstSolved": 1795684979000,
@@ -1281,26 +1317,28 @@
       ],
       "title": "Valid Anagram"
     },
-    "sort-characters-by-frequency": {
-      "id": "451",
-      "title": "Sort Characters By Frequency",
-      "slug": "sort-characters-by-frequency",
+    "top-k-frequent-elements": {
+      "id": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
       "difficulty": "Medium",
       "tags": [
+        "Array",
         "Hash Table",
-        "String",
+        "Divide and Conquer",
         "Sorting",
         "Heap (Priority Queue)",
         "Bucket Sort",
-        "Counting"
+        "Counting",
+        "Quickselect"
       ],
-      "path": "0451-sort-characters-by-frequency",
-      "firstSolved": 1796045164000,
-      "lastSolved": 1796045164000,
+      "path": "0347-top-k-frequent-elements",
+      "firstSolved": 1796068250000,
+      "lastSolved": 1796068250000,
       "langs": {
         "cpp": {
-          "hash": "99fc119b693b958df5c568edcd4cd38c286aa839601c7375649f1c3fdf6a3e17",
-          "file": "sort-characters-by-frequency.cpp",
+          "hash": "8fe5589404c1a01afc931772ffb01111c6cd164b8a381cb70b3d966bbaa96f66",
+          "file": "top-k-frequent-elements.cpp",
           "label": "C++"
         }
       },
@@ -1308,12 +1346,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "7 ms",
-          "memory": "17.4 MB",
-          "runtimePct": 20.869899999999994,
-          "memoryPct": 5.160700000000047,
-          "ts": 1796045164000,
-          "submissionId": 2206475073
+          "runtime": "5 ms",
+          "memory": "20 MB",
+          "runtimePct": 18.8393,
+          "memoryPct": 16.455599999999976,
+          "ts": 1796068250000,
+          "submissionId": 2206723122
         }
       ]
     }
@@ -1327,6 +1365,7 @@
     "2026-11-27": 1,
     "2026-11-28": 5,
     "2026-11-29": 6,
-    "2026-11-30": 2
+    "2026-11-30": 2,
+    "2026-12-01": 1
   }
 }
