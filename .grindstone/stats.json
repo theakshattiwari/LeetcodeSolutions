@@ -294,6 +294,41 @@
       ],
       "title": "Contiguous Array"
     },
+    "continuous-subarray-sum": {
+      "difficulty": "Medium",
+      "firstSolved": 1796155911000,
+      "id": "523",
+      "langs": {
+        "cpp": {
+          "file": "continuous-subarray-sum.cpp",
+          "hash": "259e7d5185f0697316c41528abd42e4d766719f556cc05dc638ca18354316186",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796155911000,
+      "path": "0523-continuous-subarray-sum",
+      "slug": "continuous-subarray-sum",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "146.5 MB",
+          "memoryPct": 28.73430000000001,
+          "runtime": "76 ms",
+          "runtimePct": 91.83919999999999,
+          "submissionId": 2207470232,
+          "ts": 1796155911000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Prefix Sum",
+        "Pigeonhole Principle"
+      ],
+      "title": "Continuous Subarray Sum"
+    },
     "find-all-numbers-disappeared-in-an-array": {
       "difficulty": "Easy",
       "firstSolved": 1795341624000,
@@ -1487,25 +1522,25 @@
       ],
       "title": "Valid Anagram"
     },
-    "continuous-subarray-sum": {
-      "id": "523",
-      "title": "Continuous Subarray Sum",
-      "slug": "continuous-subarray-sum",
-      "difficulty": "Medium",
+    "create-maximum-number": {
+      "id": "321",
+      "title": "Create Maximum Number",
+      "slug": "create-maximum-number",
+      "difficulty": "Hard",
       "tags": [
         "Array",
-        "Hash Table",
-        "Math",
-        "Prefix Sum",
-        "Pigeonhole Principle"
+        "Two Pointers",
+        "Stack",
+        "Greedy",
+        "Monotonic Stack"
       ],
-      "path": "0523-continuous-subarray-sum",
-      "firstSolved": 1796155911000,
-      "lastSolved": 1796155911000,
+      "path": "0321-create-maximum-number",
+      "firstSolved": 1796162104000,
+      "lastSolved": 1796162104000,
       "langs": {
         "cpp": {
-          "hash": "259e7d5185f0697316c41528abd42e4d766719f556cc05dc638ca18354316186",
-          "file": "continuous-subarray-sum.cpp",
+          "hash": "bda4c78f6213976792774068cededd8e671517f634138bfe3fa233c168878790",
+          "file": "create-maximum-number.cpp",
           "label": "C++"
         }
       },
@@ -1513,12 +1548,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "76 ms",
-          "memory": "146.5 MB",
-          "runtimePct": 91.83919999999999,
-          "memoryPct": 28.73430000000001,
-          "ts": 1796155911000,
-          "submissionId": 2207470232
+          "runtime": "27 ms",
+          "memory": "32.2 MB",
+          "runtimePct": 65.12990000000005,
+          "memoryPct": 53.563500000000246,
+          "ts": 1796162104000,
+          "submissionId": 2207499925
         }
       ]
     }
@@ -1534,6 +1569,6 @@
     "2026-11-29": 6,
     "2026-11-30": 2,
     "2026-12-01": 4,
-    "2026-12-02": 2
+    "2026-12-02": 3
   }
 }
