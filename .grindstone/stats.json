@@ -1057,6 +1057,38 @@
       ],
       "title": "Remove Element"
     },
+    "reverse-string": {
+      "difficulty": "Easy",
+      "firstSolved": 1796211616000,
+      "id": "344",
+      "langs": {
+        "cpp": {
+          "file": "reverse-string.cpp",
+          "hash": "3c01430e3fda9863118a1858a2bbe10608895dde9e24c5be46a3024e302685ec",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796211616000,
+      "path": "0344-reverse-string",
+      "slug": "reverse-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "27.2 MB",
+          "memoryPct": 58.19269999999997,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2207870819,
+          "ts": 1796211616000
+        }
+      ],
+      "tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "title": "Reverse String"
+    },
     "richest-customer-wealth": {
       "difficulty": "Easy",
       "firstSolved": 1795332606000,
@@ -1557,22 +1589,22 @@
       ],
       "title": "Valid Anagram"
     },
-    "reverse-string": {
-      "id": "344",
-      "title": "Reverse String",
-      "slug": "reverse-string",
+    "valid-palindrome": {
+      "id": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
       "difficulty": "Easy",
       "tags": [
         "Two Pointers",
         "String"
       ],
-      "path": "0344-reverse-string",
-      "firstSolved": 1796211616000,
-      "lastSolved": 1796211616000,
+      "path": "0125-valid-palindrome",
+      "firstSolved": 1796211805000,
+      "lastSolved": 1796211805000,
       "langs": {
         "cpp": {
-          "hash": "3c01430e3fda9863118a1858a2bbe10608895dde9e24c5be46a3024e302685ec",
-          "file": "reverse-string.cpp",
+          "hash": "98f45f8b0817e2fad7da3cdcb35efb4dc6bb4e175003ba405b912be9b1824e1a",
+          "file": "valid-palindrome.cpp",
           "label": "C++"
         }
       },
@@ -1580,12 +1612,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "27.2 MB",
-          "runtimePct": 100,
-          "memoryPct": 58.19269999999997,
-          "ts": 1796211616000,
-          "submissionId": 2207870819
+          "runtime": "3 ms",
+          "memory": "10.2 MB",
+          "runtimePct": 20.845800000000004,
+          "memoryPct": 24.90819999999999,
+          "ts": 1796211805000,
+          "submissionId": 2207872270
         }
       ]
     }
@@ -1601,6 +1633,6 @@
     "2026-11-29": 6,
     "2026-11-30": 2,
     "2026-12-01": 4,
-    "2026-12-02": 4
+    "2026-12-02": 5
   }
 }
