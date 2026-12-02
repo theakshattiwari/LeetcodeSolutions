@@ -329,6 +329,41 @@
       ],
       "title": "Continuous Subarray Sum"
     },
+    "create-maximum-number": {
+      "difficulty": "Hard",
+      "firstSolved": 1796162104000,
+      "id": "321",
+      "langs": {
+        "cpp": {
+          "file": "create-maximum-number.cpp",
+          "hash": "bda4c78f6213976792774068cededd8e671517f634138bfe3fa233c168878790",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796162104000,
+      "path": "0321-create-maximum-number",
+      "slug": "create-maximum-number",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "32.2 MB",
+          "memoryPct": 53.563500000000246,
+          "runtime": "27 ms",
+          "runtimePct": 65.12990000000005,
+          "submissionId": 2207499925,
+          "ts": 1796162104000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Stack",
+        "Greedy",
+        "Monotonic Stack"
+      ],
+      "title": "Create Maximum Number"
+    },
     "find-all-numbers-disappeared-in-an-array": {
       "difficulty": "Easy",
       "firstSolved": 1795341624000,
@@ -1522,25 +1557,22 @@
       ],
       "title": "Valid Anagram"
     },
-    "create-maximum-number": {
-      "id": "321",
-      "title": "Create Maximum Number",
-      "slug": "create-maximum-number",
-      "difficulty": "Hard",
+    "reverse-string": {
+      "id": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "difficulty": "Easy",
       "tags": [
-        "Array",
         "Two Pointers",
-        "Stack",
-        "Greedy",
-        "Monotonic Stack"
+        "String"
       ],
-      "path": "0321-create-maximum-number",
-      "firstSolved": 1796162104000,
-      "lastSolved": 1796162104000,
+      "path": "0344-reverse-string",
+      "firstSolved": 1796211616000,
+      "lastSolved": 1796211616000,
       "langs": {
         "cpp": {
-          "hash": "bda4c78f6213976792774068cededd8e671517f634138bfe3fa233c168878790",
-          "file": "create-maximum-number.cpp",
+          "hash": "3c01430e3fda9863118a1858a2bbe10608895dde9e24c5be46a3024e302685ec",
+          "file": "reverse-string.cpp",
           "label": "C++"
         }
       },
@@ -1548,12 +1580,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "27 ms",
-          "memory": "32.2 MB",
-          "runtimePct": 65.12990000000005,
-          "memoryPct": 53.563500000000246,
-          "ts": 1796162104000,
-          "submissionId": 2207499925
+          "runtime": "0 ms",
+          "memory": "27.2 MB",
+          "runtimePct": 100,
+          "memoryPct": 58.19269999999997,
+          "ts": 1796211616000,
+          "submissionId": 2207870819
         }
       ]
     }
@@ -1569,6 +1601,6 @@
     "2026-11-29": 6,
     "2026-11-30": 2,
     "2026-12-01": 4,
-    "2026-12-02": 3
+    "2026-12-02": 4
   }
 }
