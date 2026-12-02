@@ -528,6 +528,38 @@
       ],
       "title": "Group Anagrams"
     },
+    "isomorphic-strings": {
+      "difficulty": "Easy",
+      "firstSolved": 1796212372000,
+      "id": "205",
+      "langs": {
+        "cpp": {
+          "file": "isomorphic-strings.cpp",
+          "hash": "a435dab3f1a1e488f9c9cae6c9a008b65a03321ee93011831c04f9cd8974e5cb",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796212372000,
+      "path": "0205-isomorphic-strings",
+      "slug": "isomorphic-strings",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.3 MB",
+          "memoryPct": 47.43379999999997,
+          "runtime": "3 ms",
+          "runtimePct": 37.5845,
+          "submissionId": 2207876484,
+          "ts": 1796212372000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String"
+      ],
+      "title": "Isomorphic Strings"
+    },
     "longest-consecutive-sequence": {
       "difficulty": "Medium",
       "firstSolved": 1796068274000,
@@ -1655,22 +1687,25 @@
       ],
       "title": "Valid Palindrome"
     },
-    "isomorphic-strings": {
-      "id": "205",
-      "title": "Isomorphic Strings",
-      "slug": "isomorphic-strings",
-      "difficulty": "Easy",
+    "maximum-gap": {
+      "id": "164",
+      "title": "Maximum Gap",
+      "slug": "maximum-gap",
+      "difficulty": "Medium",
       "tags": [
-        "Hash Table",
-        "String"
+        "Array",
+        "Sorting",
+        "Bucket Sort",
+        "Radix Sort",
+        "Pigeonhole Principle"
       ],
-      "path": "0205-isomorphic-strings",
-      "firstSolved": 1796212372000,
-      "lastSolved": 1796212372000,
+      "path": "0164-maximum-gap",
+      "firstSolved": 1796219191000,
+      "lastSolved": 1796219191000,
       "langs": {
         "cpp": {
-          "hash": "a435dab3f1a1e488f9c9cae6c9a008b65a03321ee93011831c04f9cd8974e5cb",
-          "file": "isomorphic-strings.cpp",
+          "hash": "bbc0ecd1b1af46a4bc3e3b7c09fa1518307c40d295813b4769800c6d11246be7",
+          "file": "maximum-gap.cpp",
           "label": "C++"
         }
       },
@@ -1678,12 +1713,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "3 ms",
-          "memory": "9.3 MB",
-          "runtimePct": 37.5845,
-          "memoryPct": 47.43379999999997,
-          "ts": 1796212372000,
-          "submissionId": 2207876484
+          "runtime": "143 ms",
+          "memory": "85.7 MB",
+          "runtimePct": 5.9270000000000485,
+          "memoryPct": 90.16810000000001,
+          "ts": 1796219191000,
+          "submissionId": 2207940255
         }
       ]
     }
@@ -1699,6 +1734,6 @@
     "2026-11-29": 6,
     "2026-11-30": 2,
     "2026-12-01": 4,
-    "2026-12-02": 7
+    "2026-12-02": 8
   }
 }
