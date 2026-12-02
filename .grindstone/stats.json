@@ -460,6 +460,40 @@
       ],
       "title": "First Missing Positive"
     },
+    "first-unique-character-in-a-string": {
+      "difficulty": "Easy",
+      "firstSolved": 1796211923000,
+      "id": "387",
+      "langs": {
+        "cpp": {
+          "file": "first-unique-character-in-a-string.cpp",
+          "hash": "c156591964e25db3ecafcf3d639336ec82738be61e5f5675dc93046f66734b9f",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796211923000,
+      "path": "0387-first-unique-character-in-a-string",
+      "slug": "first-unique-character-in-a-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "14.7 MB",
+          "memoryPct": 55.79690000000001,
+          "runtime": "6 ms",
+          "runtimePct": 60.4298,
+          "submissionId": 2207873131,
+          "ts": 1796211923000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Queue",
+        "Counting"
+      ],
+      "title": "First Unique Character in a String"
+    },
     "group-anagrams": {
       "difficulty": "Medium",
       "firstSolved": 1796043590000,
@@ -1621,24 +1655,22 @@
       ],
       "title": "Valid Palindrome"
     },
-    "first-unique-character-in-a-string": {
-      "id": "387",
-      "title": "First Unique Character in a String",
-      "slug": "first-unique-character-in-a-string",
+    "isomorphic-strings": {
+      "id": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
       "difficulty": "Easy",
       "tags": [
         "Hash Table",
-        "String",
-        "Queue",
-        "Counting"
+        "String"
       ],
-      "path": "0387-first-unique-character-in-a-string",
-      "firstSolved": 1796211923000,
-      "lastSolved": 1796211923000,
+      "path": "0205-isomorphic-strings",
+      "firstSolved": 1796212372000,
+      "lastSolved": 1796212372000,
       "langs": {
         "cpp": {
-          "hash": "c156591964e25db3ecafcf3d639336ec82738be61e5f5675dc93046f66734b9f",
-          "file": "first-unique-character-in-a-string.cpp",
+          "hash": "a435dab3f1a1e488f9c9cae6c9a008b65a03321ee93011831c04f9cd8974e5cb",
+          "file": "isomorphic-strings.cpp",
           "label": "C++"
         }
       },
@@ -1646,12 +1678,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "6 ms",
-          "memory": "14.7 MB",
-          "runtimePct": 60.4298,
-          "memoryPct": 55.79690000000001,
-          "ts": 1796211923000,
-          "submissionId": 2207873131
+          "runtime": "3 ms",
+          "memory": "9.3 MB",
+          "runtimePct": 37.5845,
+          "memoryPct": 47.43379999999997,
+          "ts": 1796212372000,
+          "submissionId": 2207876484
         }
       ]
     }
@@ -1667,6 +1699,6 @@
     "2026-11-29": 6,
     "2026-11-30": 2,
     "2026-12-01": 4,
-    "2026-12-02": 6
+    "2026-12-02": 7
   }
 }
