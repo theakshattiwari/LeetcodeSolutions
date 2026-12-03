@@ -726,6 +726,41 @@
       ],
       "title": "Maximum Average Subarray I"
     },
+    "maximum-gap": {
+      "difficulty": "Medium",
+      "firstSolved": 1796219191000,
+      "id": "164",
+      "langs": {
+        "cpp": {
+          "file": "maximum-gap.cpp",
+          "hash": "bbc0ecd1b1af46a4bc3e3b7c09fa1518307c40d295813b4769800c6d11246be7",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796219191000,
+      "path": "0164-maximum-gap",
+      "slug": "maximum-gap",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "85.7 MB",
+          "memoryPct": 90.16810000000001,
+          "runtime": "143 ms",
+          "runtimePct": 5.9270000000000485,
+          "submissionId": 2207940255,
+          "ts": 1796219191000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Sorting",
+        "Bucket Sort",
+        "Radix Sort",
+        "Pigeonhole Principle"
+      ],
+      "title": "Maximum Gap"
+    },
     "maximum-number-of-vowels-in-a-substring-of-given-length": {
       "difficulty": "Medium",
       "firstSolved": 1795807405000,
@@ -1687,25 +1722,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "maximum-gap": {
-      "id": "164",
-      "title": "Maximum Gap",
-      "slug": "maximum-gap",
+    "longest-substring-without-repeating-characters": {
+      "id": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
       "difficulty": "Medium",
       "tags": [
-        "Array",
-        "Sorting",
-        "Bucket Sort",
-        "Radix Sort",
-        "Pigeonhole Principle"
+        "Hash Table",
+        "String",
+        "Sliding Window"
       ],
-      "path": "0164-maximum-gap",
-      "firstSolved": 1796219191000,
-      "lastSolved": 1796219191000,
+      "path": "0003-longest-substring-without-repeating-characters",
+      "firstSolved": 1796301054000,
+      "lastSolved": 1796301054000,
       "langs": {
         "cpp": {
-          "hash": "bbc0ecd1b1af46a4bc3e3b7c09fa1518307c40d295813b4769800c6d11246be7",
-          "file": "maximum-gap.cpp",
+          "hash": "29794372836a6c828f7b3d3fa0902fdef13f66c3342795522f02c33f85a3b4bf",
+          "file": "longest-substring-without-repeating-characters.cpp",
           "label": "C++"
         }
       },
@@ -1713,12 +1746,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "143 ms",
-          "memory": "85.7 MB",
-          "runtimePct": 5.9270000000000485,
-          "memoryPct": 90.16810000000001,
-          "ts": 1796219191000,
-          "submissionId": 2207940255
+          "runtime": "297 ms",
+          "memory": "81.6 MB",
+          "runtimePct": 30.61010000000002,
+          "memoryPct": 6.271699999999633,
+          "ts": 1796301054000,
+          "submissionId": 2208617714
         }
       ]
     }
@@ -1734,6 +1767,7 @@
     "2026-11-29": 6,
     "2026-11-30": 2,
     "2026-12-01": 4,
-    "2026-12-02": 8
+    "2026-12-02": 8,
+    "2026-12-03": 1
   }
 }
