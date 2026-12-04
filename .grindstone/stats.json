@@ -593,6 +593,39 @@
       ],
       "title": "Longest Consecutive Sequence"
     },
+    "longest-substring-without-repeating-characters": {
+      "difficulty": "Medium",
+      "firstSolved": 1796301054000,
+      "id": "3",
+      "langs": {
+        "cpp": {
+          "file": "longest-substring-without-repeating-characters.cpp",
+          "hash": "29794372836a6c828f7b3d3fa0902fdef13f66c3342795522f02c33f85a3b4bf",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796301054000,
+      "path": "0003-longest-substring-without-repeating-characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "81.6 MB",
+          "memoryPct": 6.271699999999633,
+          "runtime": "297 ms",
+          "runtimePct": 30.61010000000002,
+          "submissionId": 2208617714,
+          "ts": 1796301054000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Longest Substring Without Repeating Characters"
+    },
     "majority-element": {
       "difficulty": "Easy",
       "firstSolved": 1795810158000,
@@ -1722,23 +1755,24 @@
       ],
       "title": "Valid Palindrome"
     },
-    "longest-substring-without-repeating-characters": {
-      "id": "3",
-      "title": "Longest Substring Without Repeating Characters",
-      "slug": "longest-substring-without-repeating-characters",
+    "permutation-in-string": {
+      "id": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
       "difficulty": "Medium",
       "tags": [
         "Hash Table",
+        "Two Pointers",
         "String",
         "Sliding Window"
       ],
-      "path": "0003-longest-substring-without-repeating-characters",
-      "firstSolved": 1796301054000,
-      "lastSolved": 1796301054000,
+      "path": "0567-permutation-in-string",
+      "firstSolved": 1796402722000,
+      "lastSolved": 1796402722000,
       "langs": {
         "cpp": {
-          "hash": "29794372836a6c828f7b3d3fa0902fdef13f66c3342795522f02c33f85a3b4bf",
-          "file": "longest-substring-without-repeating-characters.cpp",
+          "hash": "0f88b0611c5b029638e3fa732d6121b937035a67ff43ef1fd4955285c80e8c53",
+          "file": "permutation-in-string.cpp",
           "label": "C++"
         }
       },
@@ -1746,12 +1780,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "297 ms",
-          "memory": "81.6 MB",
-          "runtimePct": 30.61010000000002,
-          "memoryPct": 6.271699999999633,
-          "ts": 1796301054000,
-          "submissionId": 2208617714
+          "runtime": "3 ms",
+          "memory": "10 MB",
+          "runtimePct": 61.5735,
+          "memoryPct": 38.04270000000001,
+          "ts": 1796402722000,
+          "submissionId": 2209479840
         }
       ]
     }
@@ -1768,6 +1802,7 @@
     "2026-11-30": 2,
     "2026-12-01": 4,
     "2026-12-02": 8,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-04": 1
   }
 }
