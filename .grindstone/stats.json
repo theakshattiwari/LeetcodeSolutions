@@ -626,6 +626,39 @@
       ],
       "title": "Longest Consecutive Sequence"
     },
+    "longest-repeating-character-replacement": {
+      "difficulty": "Medium",
+      "firstSolved": 1796628208000,
+      "id": "424",
+      "langs": {
+        "cpp": {
+          "file": "longest-repeating-character-replacement.cpp",
+          "hash": "620ce261e8fc437fa439c2cc95586fb55450476807ca13221d6aa85fdb715b10",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796628208000,
+      "path": "0424-longest-repeating-character-replacement",
+      "slug": "longest-repeating-character-replacement",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "10.9 MB",
+          "memoryPct": 43.38719999999998,
+          "runtime": "2 ms",
+          "runtimePct": 76.9532,
+          "submissionId": 2211296109,
+          "ts": 1796628208000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Longest Repeating Character Replacement"
+    },
     "longest-substring-without-repeating-characters": {
       "difficulty": "Medium",
       "firstSolved": 1796301054000,
@@ -1832,23 +1865,25 @@
       ],
       "title": "Valid Palindrome"
     },
-    "longest-repeating-character-replacement": {
-      "id": "424",
-      "title": "Longest Repeating Character Replacement",
-      "slug": "longest-repeating-character-replacement",
-      "difficulty": "Medium",
+    "couples-holding-hands": {
+      "id": "765",
+      "title": "Couples Holding Hands",
+      "slug": "couples-holding-hands",
+      "difficulty": "Hard",
       "tags": [
-        "Hash Table",
-        "String",
-        "Sliding Window"
+        "Greedy",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Graph Theory"
       ],
-      "path": "0424-longest-repeating-character-replacement",
-      "firstSolved": 1796628208000,
-      "lastSolved": 1796628208000,
+      "path": "0765-couples-holding-hands",
+      "firstSolved": 1796644642000,
+      "lastSolved": 1796644642000,
       "langs": {
         "cpp": {
-          "hash": "620ce261e8fc437fa439c2cc95586fb55450476807ca13221d6aa85fdb715b10",
-          "file": "longest-repeating-character-replacement.cpp",
+          "hash": "16f8d8350062fa449840e305df4c24f4453b93e904c8074a073cdaa934a3c766",
+          "file": "couples-holding-hands.cpp",
           "label": "C++"
         }
       },
@@ -1856,12 +1891,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "10.9 MB",
-          "runtimePct": 76.9532,
-          "memoryPct": 43.38719999999998,
-          "ts": 1796628208000,
-          "submissionId": 2211296109
+          "runtime": "3 ms",
+          "memory": "10 MB",
+          "runtimePct": 2.6648999999999976,
+          "memoryPct": 42.917199999999994,
+          "ts": 1796644642000,
+          "submissionId": 2211472890
         }
       ]
     }
@@ -1881,6 +1916,6 @@
     "2026-12-03": 1,
     "2026-12-04": 1,
     "2026-12-06": 1,
-    "2026-12-07": 2
+    "2026-12-07": 3
   }
 }
