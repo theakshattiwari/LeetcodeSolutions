@@ -627,35 +627,29 @@
       "title": "Longest Consecutive Sequence"
     },
     "longest-substring-without-repeating-characters": {
-      "id": "3",
-      "title": "Longest Substring Without Repeating Characters",
-      "slug": "longest-substring-without-repeating-characters",
       "difficulty": "Medium",
-      "tags": [
-        "Hash Table",
-        "String",
-        "Sliding Window"
-      ],
-      "path": "0003-longest-substring-without-repeating-characters",
       "firstSolved": 1796301054000,
-      "lastSolved": 1796626488000,
+      "id": "3",
       "langs": {
         "cpp": {
-          "hash": "27035ae286d9bc6b1079e2689c6bd74a6c17a005fd49af0036b2e74afd877627",
           "file": "longest-substring-without-repeating-characters.cpp",
+          "hash": "27035ae286d9bc6b1079e2689c6bd74a6c17a005fd49af0036b2e74afd877627",
           "label": "C++"
         }
       },
+      "lastSolved": 1796626488000,
+      "path": "0003-longest-substring-without-repeating-characters",
+      "slug": "longest-substring-without-repeating-characters",
       "submissions": [
         {
-          "lang": "cpp",
           "label": "C++",
-          "runtime": "62 ms",
+          "lang": "cpp",
           "memory": "19.2 MB",
-          "runtimePct": 48.28569999999997,
           "memoryPct": 54.565,
-          "ts": 1796626488000,
-          "submissionId": 2211276361
+          "runtime": "62 ms",
+          "runtimePct": 48.28569999999997,
+          "submissionId": 2211276361,
+          "ts": 1796626488000
         },
         {
           "label": "C++",
@@ -667,7 +661,13 @@
           "submissionId": 2208617714,
           "ts": 1796301054000
         }
-      ]
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Longest Substring Without Repeating Characters"
     },
     "majority-element": {
       "difficulty": "Easy",
@@ -1831,6 +1831,39 @@
         "String"
       ],
       "title": "Valid Palindrome"
+    },
+    "longest-repeating-character-replacement": {
+      "id": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "path": "0424-longest-repeating-character-replacement",
+      "firstSolved": 1796628208000,
+      "lastSolved": 1796628208000,
+      "langs": {
+        "cpp": {
+          "hash": "620ce261e8fc437fa439c2cc95586fb55450476807ca13221d6aa85fdb715b10",
+          "file": "longest-repeating-character-replacement.cpp",
+          "label": "C++"
+        }
+      },
+      "submissions": [
+        {
+          "lang": "cpp",
+          "label": "C++",
+          "runtime": "2 ms",
+          "memory": "10.9 MB",
+          "runtimePct": 76.9532,
+          "memoryPct": 43.38719999999998,
+          "ts": 1796628208000,
+          "submissionId": 2211296109
+        }
+      ]
     }
   },
   "activity": {
@@ -1848,6 +1881,6 @@
     "2026-12-03": 1,
     "2026-12-04": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 2
   }
 }
