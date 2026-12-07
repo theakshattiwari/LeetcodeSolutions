@@ -47,6 +47,7 @@ Notice that the answer must be a substring, &quot;pwke&quot; is a subsequence an
 
 | Language | Runtime (beats) | Memory (beats) | Date |
 |---|---|---|---|
+| [C++](./longest-substring-without-repeating-characters.cpp) | 62 ms (48.3%) | 19.2 MB (54.6%) | 2026-12-07 |
 | [C++](./longest-substring-without-repeating-characters.cpp) | 297 ms (30.6%) | 81.6 MB (6.3%) | 2026-12-03 |
 
 <sub>Synced with Grindstone</sub>
