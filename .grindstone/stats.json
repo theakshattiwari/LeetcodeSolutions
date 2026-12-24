@@ -329,6 +329,41 @@
       ],
       "title": "Continuous Subarray Sum"
     },
+    "couples-holding-hands": {
+      "difficulty": "Hard",
+      "firstSolved": 1796644642000,
+      "id": "765",
+      "langs": {
+        "cpp": {
+          "file": "couples-holding-hands.cpp",
+          "hash": "16f8d8350062fa449840e305df4c24f4453b93e904c8074a073cdaa934a3c766",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796644642000,
+      "path": "0765-couples-holding-hands",
+      "slug": "couples-holding-hands",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "10 MB",
+          "memoryPct": 42.917199999999994,
+          "runtime": "3 ms",
+          "runtimePct": 2.6648999999999976,
+          "submissionId": 2211472890,
+          "ts": 1796644642000
+        }
+      ],
+      "tags": [
+        "Greedy",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Graph Theory"
+      ],
+      "title": "Couples Holding Hands"
+    },
     "create-maximum-number": {
       "difficulty": "Hard",
       "firstSolved": 1796162104000,
@@ -1865,25 +1900,24 @@
       ],
       "title": "Valid Palindrome"
     },
-    "couples-holding-hands": {
-      "id": "765",
-      "title": "Couples Holding Hands",
-      "slug": "couples-holding-hands",
-      "difficulty": "Hard",
+    "longest-palindromic-substring": {
+      "id": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "difficulty": "Medium",
       "tags": [
-        "Greedy",
-        "Depth-First Search",
-        "Breadth-First Search",
-        "Union-Find",
-        "Graph Theory"
+        "Two Pointers",
+        "String",
+        "Dynamic Programming",
+        "Manacher"
       ],
-      "path": "0765-couples-holding-hands",
-      "firstSolved": 1796644642000,
-      "lastSolved": 1796644642000,
+      "path": "0005-longest-palindromic-substring",
+      "firstSolved": 1798154279000,
+      "lastSolved": 1798154279000,
       "langs": {
         "cpp": {
-          "hash": "16f8d8350062fa449840e305df4c24f4453b93e904c8074a073cdaa934a3c766",
-          "file": "couples-holding-hands.cpp",
+          "hash": "bd75059a1fa7ac023bdb8bda3463d393096db3f36ed57cfc1548f6155af0a2ae",
+          "file": "longest-palindromic-substring.cpp",
           "label": "C++"
         }
       },
@@ -1891,12 +1925,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "3 ms",
-          "memory": "10 MB",
-          "runtimePct": 2.6648999999999976,
-          "memoryPct": 42.917199999999994,
-          "ts": 1796644642000,
-          "submissionId": 2211472890
+          "runtime": "134 ms",
+          "memory": "164.6 MB",
+          "runtimePct": 23.397499999999972,
+          "memoryPct": 14.07549999999992,
+          "ts": 1798154279000,
+          "submissionId": 2224263463
         }
       ]
     }
@@ -1916,6 +1950,7 @@
     "2026-12-03": 1,
     "2026-12-04": 1,
     "2026-12-06": 1,
-    "2026-12-07": 3
+    "2026-12-07": 3,
+    "2026-12-25": 1
   }
 }
