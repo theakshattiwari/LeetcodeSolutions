@@ -1174,6 +1174,39 @@
       ],
       "title": "Move Zeroes"
     },
+    "palindromic-substrings": {
+      "difficulty": "Medium",
+      "firstSolved": 1798158400000,
+      "id": "647",
+      "langs": {
+        "cpp": {
+          "file": "palindromic-substrings.cpp",
+          "hash": "6081930e4b7350dc2ce7759ee9cb67ea3ddbd473369376ac9d065bed1a25f967",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798158400000,
+      "path": "0647-palindromic-substrings",
+      "slug": "palindromic-substrings",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "20.9 MB",
+          "memoryPct": 28.88029999999997,
+          "runtime": "15 ms",
+          "runtimePct": 47.00109999999998,
+          "submissionId": 2224273007,
+          "ts": 1798158400000
+        }
+      ],
+      "tags": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming"
+      ],
+      "title": "Palindromic Substrings"
+    },
     "permutation-in-string": {
       "difficulty": "Medium",
       "firstSolved": 1796402722000,
@@ -1934,23 +1967,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "palindromic-substrings": {
-      "id": "647",
-      "title": "Palindromic Substrings",
-      "slug": "palindromic-substrings",
-      "difficulty": "Medium",
+    "longest-common-prefix": {
+      "id": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "difficulty": "Easy",
       "tags": [
-        "Two Pointers",
+        "Array",
         "String",
-        "Dynamic Programming"
+        "Trie"
       ],
-      "path": "0647-palindromic-substrings",
-      "firstSolved": 1798158400000,
-      "lastSolved": 1798158400000,
+      "path": "0014-longest-common-prefix",
+      "firstSolved": 1798159328000,
+      "lastSolved": 1798159328000,
       "langs": {
         "cpp": {
-          "hash": "6081930e4b7350dc2ce7759ee9cb67ea3ddbd473369376ac9d065bed1a25f967",
-          "file": "palindromic-substrings.cpp",
+          "hash": "c04468820be895c3bffbcbeadbbf0748e4116487cfe0f7c11c03a568c4645c65",
+          "file": "longest-common-prefix.cpp",
           "label": "C++"
         }
       },
@@ -1958,12 +1991,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "15 ms",
-          "memory": "20.9 MB",
-          "runtimePct": 47.00109999999998,
-          "memoryPct": 28.88029999999997,
-          "ts": 1798158400000,
-          "submissionId": 2224273007
+          "runtime": "0 ms",
+          "memory": "11.8 MB",
+          "runtimePct": 100,
+          "memoryPct": 65.56099999999999,
+          "ts": 1798159328000,
+          "submissionId": 2224275318
         }
       ]
     }
@@ -1984,6 +2017,6 @@
     "2026-12-04": 1,
     "2026-12-06": 1,
     "2026-12-07": 3,
-    "2026-12-25": 2
+    "2026-12-25": 3
   }
 }
