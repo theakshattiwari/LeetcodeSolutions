@@ -661,6 +661,40 @@
       ],
       "title": "Longest Consecutive Sequence"
     },
+    "longest-palindromic-substring": {
+      "difficulty": "Medium",
+      "firstSolved": 1798154279000,
+      "id": "5",
+      "langs": {
+        "cpp": {
+          "file": "longest-palindromic-substring.cpp",
+          "hash": "bd75059a1fa7ac023bdb8bda3463d393096db3f36ed57cfc1548f6155af0a2ae",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798154279000,
+      "path": "0005-longest-palindromic-substring",
+      "slug": "longest-palindromic-substring",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "164.6 MB",
+          "memoryPct": 14.07549999999992,
+          "runtime": "134 ms",
+          "runtimePct": 23.397499999999972,
+          "submissionId": 2224263463,
+          "ts": 1798154279000
+        }
+      ],
+      "tags": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming",
+        "Manacher"
+      ],
+      "title": "Longest Palindromic Substring"
+    },
     "longest-repeating-character-replacement": {
       "difficulty": "Medium",
       "firstSolved": 1796628208000,
@@ -1900,24 +1934,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "longest-palindromic-substring": {
-      "id": "5",
-      "title": "Longest Palindromic Substring",
-      "slug": "longest-palindromic-substring",
+    "palindromic-substrings": {
+      "id": "647",
+      "title": "Palindromic Substrings",
+      "slug": "palindromic-substrings",
       "difficulty": "Medium",
       "tags": [
         "Two Pointers",
         "String",
-        "Dynamic Programming",
-        "Manacher"
+        "Dynamic Programming"
       ],
-      "path": "0005-longest-palindromic-substring",
-      "firstSolved": 1798154279000,
-      "lastSolved": 1798154279000,
+      "path": "0647-palindromic-substrings",
+      "firstSolved": 1798158400000,
+      "lastSolved": 1798158400000,
       "langs": {
         "cpp": {
-          "hash": "bd75059a1fa7ac023bdb8bda3463d393096db3f36ed57cfc1548f6155af0a2ae",
-          "file": "longest-palindromic-substring.cpp",
+          "hash": "6081930e4b7350dc2ce7759ee9cb67ea3ddbd473369376ac9d065bed1a25f967",
+          "file": "palindromic-substrings.cpp",
           "label": "C++"
         }
       },
@@ -1925,12 +1958,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "134 ms",
-          "memory": "164.6 MB",
-          "runtimePct": 23.397499999999972,
-          "memoryPct": 14.07549999999992,
-          "ts": 1798154279000,
-          "submissionId": 2224263463
+          "runtime": "15 ms",
+          "memory": "20.9 MB",
+          "runtimePct": 47.00109999999998,
+          "memoryPct": 28.88029999999997,
+          "ts": 1798158400000,
+          "submissionId": 2224273007
         }
       ]
     }
@@ -1951,6 +1984,6 @@
     "2026-12-04": 1,
     "2026-12-06": 1,
     "2026-12-07": 3,
-    "2026-12-25": 1
+    "2026-12-25": 2
   }
 }
