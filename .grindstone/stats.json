@@ -2001,22 +2001,55 @@
       "title": "Valid Palindrome"
     },
     "valid-palindrome-ii": {
-      "id": "680",
-      "title": "Valid Palindrome II",
-      "slug": "valid-palindrome-ii",
       "difficulty": "Easy",
+      "firstSolved": 1798253162000,
+      "id": "680",
+      "langs": {
+        "cpp": {
+          "file": "valid-palindrome-ii.cpp",
+          "hash": "0e27d49968a9fdb0afa369730beee1cc1c8d6dbfa6b61dc89c41c56d9db243ac",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798253162000,
+      "path": "0680-valid-palindrome-ii",
+      "slug": "valid-palindrome-ii",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "26.9 MB",
+          "memoryPct": 8.463300000000022,
+          "runtime": "10 ms",
+          "runtimePct": 23.211000000000006,
+          "submissionId": 2224868151,
+          "ts": 1798253162000
+        }
+      ],
       "tags": [
         "Two Pointers",
         "String",
         "Greedy"
       ],
-      "path": "0680-valid-palindrome-ii",
-      "firstSolved": 1798253162000,
-      "lastSolved": 1798253162000,
+      "title": "Valid Palindrome II"
+    },
+    "minimum-window-substring": {
+      "id": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "difficulty": "Hard",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "path": "0076-minimum-window-substring",
+      "firstSolved": 1798321712000,
+      "lastSolved": 1798321712000,
       "langs": {
         "cpp": {
-          "hash": "0e27d49968a9fdb0afa369730beee1cc1c8d6dbfa6b61dc89c41c56d9db243ac",
-          "file": "valid-palindrome-ii.cpp",
+          "hash": "d889f674755397d92f86481d23b1ca0279ad795882666aa64c1c9024a72f9bef",
+          "file": "minimum-window-substring.cpp",
           "label": "C++"
         }
       },
@@ -2024,12 +2057,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "10 ms",
-          "memory": "26.9 MB",
-          "runtimePct": 23.211000000000006,
-          "memoryPct": 8.463300000000022,
-          "ts": 1798253162000,
-          "submissionId": 2224868151
+          "runtime": "15 ms",
+          "memory": "11.4 MB",
+          "runtimePct": 28.271,
+          "memoryPct": 42.519299999999966,
+          "ts": 1798321712000,
+          "submissionId": 2225460245
         }
       ]
     }
@@ -2051,6 +2084,7 @@
     "2026-12-06": 1,
     "2026-12-07": 3,
     "2026-12-25": 3,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 1
   }
 }
