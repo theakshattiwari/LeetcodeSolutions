@@ -496,6 +496,42 @@
       ],
       "title": "Find Pivot Index"
     },
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "difficulty": "Easy",
+      "firstSolved": 1798322719000,
+      "id": "28",
+      "langs": {
+        "cpp": {
+          "file": "find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "hash": "41f4fdf789c882a22a38aba6fbdab6129643f8a36d2ca3178e86b997a6c7b7a5",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798322719000,
+      "path": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.1 MB",
+          "memoryPct": 54.72700000000002,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2225463450,
+          "ts": 1798322719000
+        }
+      ],
+      "tags": [
+        "Two Pointers",
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
+      ],
+      "title": "Find the Index of the First Occurrence in a String"
+    },
     "first-missing-positive": {
       "difficulty": "Hard",
       "firstSolved": 1795892443000,
@@ -2066,26 +2102,24 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "find-the-index-of-the-first-occurrence-in-a-string": {
-      "id": "28",
-      "title": "Find the Index of the First Occurrence in a String",
-      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+    "repeated-substring-pattern": {
+      "id": "459",
+      "title": "Repeated Substring Pattern",
+      "slug": "repeated-substring-pattern",
       "difficulty": "Easy",
       "tags": [
-        "Two Pointers",
         "String",
         "String Matching",
         "Z Algorithm",
-        "Knuth–Morris–Pratt Algorithm",
-        "Boyer–Moore String-Search Algorithm"
+        "Knuth–Morris–Pratt Algorithm"
       ],
-      "path": "0028-find-the-index-of-the-first-occurrence-in-a-string",
-      "firstSolved": 1798322719000,
-      "lastSolved": 1798322719000,
+      "path": "0459-repeated-substring-pattern",
+      "firstSolved": 1798324516000,
+      "lastSolved": 1798324516000,
       "langs": {
         "cpp": {
-          "hash": "41f4fdf789c882a22a38aba6fbdab6129643f8a36d2ca3178e86b997a6c7b7a5",
-          "file": "find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "hash": "db1230fe10899492593346c7efea4e13ec43794cdf0e29679976c57f10340e03",
+          "file": "repeated-substring-pattern.cpp",
           "label": "C++"
         }
       },
@@ -2093,12 +2127,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "9.1 MB",
-          "runtimePct": 100,
-          "memoryPct": 54.72700000000002,
-          "ts": 1798322719000,
-          "submissionId": 2225463450
+          "runtime": "6 ms",
+          "memory": "15.1 MB",
+          "runtimePct": 74.03920000000001,
+          "memoryPct": 66.4976,
+          "ts": 1798324516000,
+          "submissionId": 2225468990
         }
       ]
     }
@@ -2121,6 +2155,6 @@
     "2026-12-07": 3,
     "2026-12-25": 3,
     "2026-12-26": 1,
-    "2026-12-27": 2
+    "2026-12-27": 3
   }
 }
