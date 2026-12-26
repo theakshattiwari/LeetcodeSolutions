@@ -1505,6 +1505,40 @@
       ],
       "title": "Remove Element"
     },
+    "repeated-substring-pattern": {
+      "difficulty": "Easy",
+      "firstSolved": 1798324516000,
+      "id": "459",
+      "langs": {
+        "cpp": {
+          "file": "repeated-substring-pattern.cpp",
+          "hash": "db1230fe10899492593346c7efea4e13ec43794cdf0e29679976c57f10340e03",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798324516000,
+      "path": "0459-repeated-substring-pattern",
+      "slug": "repeated-substring-pattern",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "15.1 MB",
+          "memoryPct": 66.4976,
+          "runtime": "6 ms",
+          "runtimePct": 74.03920000000001,
+          "submissionId": 2225468990,
+          "ts": 1798324516000
+        }
+      ],
+      "tags": [
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm"
+      ],
+      "title": "Repeated Substring Pattern"
+    },
     "reverse-string": {
       "difficulty": "Easy",
       "firstSolved": 1796211616000,
@@ -2102,24 +2136,28 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "repeated-substring-pattern": {
-      "id": "459",
-      "title": "Repeated Substring Pattern",
-      "slug": "repeated-substring-pattern",
-      "difficulty": "Easy",
+    "repeated-dna-sequences": {
+      "id": "187",
+      "title": "Repeated DNA Sequences",
+      "slug": "repeated-dna-sequences",
+      "difficulty": "Medium",
       "tags": [
+        "Hash Table",
         "String",
-        "String Matching",
+        "Bit Manipulation",
+        "Sliding Window",
+        "Rolling Hash",
+        "Hash Function",
         "Z Algorithm",
-        "Knuth–Morris–Pratt Algorithm"
+        "Boyer–Moore String-Search Algorithm"
       ],
-      "path": "0459-repeated-substring-pattern",
-      "firstSolved": 1798324516000,
-      "lastSolved": 1798324516000,
+      "path": "0187-repeated-dna-sequences",
+      "firstSolved": 1798325493000,
+      "lastSolved": 1798325493000,
       "langs": {
         "cpp": {
-          "hash": "db1230fe10899492593346c7efea4e13ec43794cdf0e29679976c57f10340e03",
-          "file": "repeated-substring-pattern.cpp",
+          "hash": "0b6c1ab45852b7e34d5605494349143088a70e1f83bbac0048a322cc14629e1c",
+          "file": "repeated-dna-sequences.cpp",
           "label": "C++"
         }
       },
@@ -2127,12 +2165,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "6 ms",
-          "memory": "15.1 MB",
-          "runtimePct": 74.03920000000001,
-          "memoryPct": 66.4976,
-          "ts": 1798324516000,
-          "submissionId": 2225468990
+          "runtime": "1371 ms",
+          "memory": "375.3 MB",
+          "runtimePct": 72.51689999999942,
+          "memoryPct": 78.13799999999966,
+          "ts": 1798325493000,
+          "submissionId": 2225471908
         }
       ]
     }
@@ -2155,6 +2193,6 @@
     "2026-12-07": 3,
     "2026-12-25": 3,
     "2026-12-26": 1,
-    "2026-12-27": 3
+    "2026-12-27": 4
   }
 }
