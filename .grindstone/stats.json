@@ -1139,6 +1139,39 @@
       ],
       "title": "Minimum Size Subarray Sum"
     },
+    "minimum-window-substring": {
+      "difficulty": "Hard",
+      "firstSolved": 1798321712000,
+      "id": "76",
+      "langs": {
+        "cpp": {
+          "file": "minimum-window-substring.cpp",
+          "hash": "d889f674755397d92f86481d23b1ca0279ad795882666aa64c1c9024a72f9bef",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798321712000,
+      "path": "0076-minimum-window-substring",
+      "slug": "minimum-window-substring",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.4 MB",
+          "memoryPct": 42.519299999999966,
+          "runtime": "15 ms",
+          "runtimePct": 28.271,
+          "submissionId": 2225460245,
+          "ts": 1798321712000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Minimum Window Substring"
+    },
     "missing-number": {
       "difficulty": "Easy",
       "firstSolved": 1795890203000,
@@ -2033,23 +2066,26 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "minimum-window-substring": {
-      "id": "76",
-      "title": "Minimum Window Substring",
-      "slug": "minimum-window-substring",
-      "difficulty": "Hard",
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "id": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
       "tags": [
-        "Hash Table",
+        "Two Pointers",
         "String",
-        "Sliding Window"
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
       ],
-      "path": "0076-minimum-window-substring",
-      "firstSolved": 1798321712000,
-      "lastSolved": 1798321712000,
+      "path": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "firstSolved": 1798322719000,
+      "lastSolved": 1798322719000,
       "langs": {
         "cpp": {
-          "hash": "d889f674755397d92f86481d23b1ca0279ad795882666aa64c1c9024a72f9bef",
-          "file": "minimum-window-substring.cpp",
+          "hash": "41f4fdf789c882a22a38aba6fbdab6129643f8a36d2ca3178e86b997a6c7b7a5",
+          "file": "find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "label": "C++"
         }
       },
@@ -2057,12 +2093,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "15 ms",
-          "memory": "11.4 MB",
-          "runtimePct": 28.271,
-          "memoryPct": 42.519299999999966,
-          "ts": 1798321712000,
-          "submissionId": 2225460245
+          "runtime": "0 ms",
+          "memory": "9.1 MB",
+          "runtimePct": 100,
+          "memoryPct": 54.72700000000002,
+          "ts": 1798322719000,
+          "submissionId": 2225463450
         }
       ]
     }
@@ -2085,6 +2121,6 @@
     "2026-12-07": 3,
     "2026-12-25": 3,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 2
   }
 }
