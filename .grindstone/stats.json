@@ -628,6 +628,39 @@
       ],
       "title": "Isomorphic Strings"
     },
+    "longest-common-prefix": {
+      "difficulty": "Easy",
+      "firstSolved": 1798159328000,
+      "id": "14",
+      "langs": {
+        "cpp": {
+          "file": "longest-common-prefix.cpp",
+          "hash": "c04468820be895c3bffbcbeadbbf0748e4116487cfe0f7c11c03a568c4645c65",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798159328000,
+      "path": "0014-longest-common-prefix",
+      "slug": "longest-common-prefix",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.8 MB",
+          "memoryPct": 65.56099999999999,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2224275318,
+          "ts": 1798159328000
+        }
+      ],
+      "tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "title": "Longest Common Prefix"
+    },
     "longest-consecutive-sequence": {
       "difficulty": "Medium",
       "firstSolved": 1796068274000,
@@ -1967,23 +2000,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "longest-common-prefix": {
-      "id": "14",
-      "title": "Longest Common Prefix",
-      "slug": "longest-common-prefix",
+    "valid-palindrome-ii": {
+      "id": "680",
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
       "difficulty": "Easy",
       "tags": [
-        "Array",
+        "Two Pointers",
         "String",
-        "Trie"
+        "Greedy"
       ],
-      "path": "0014-longest-common-prefix",
-      "firstSolved": 1798159328000,
-      "lastSolved": 1798159328000,
+      "path": "0680-valid-palindrome-ii",
+      "firstSolved": 1798253162000,
+      "lastSolved": 1798253162000,
       "langs": {
         "cpp": {
-          "hash": "c04468820be895c3bffbcbeadbbf0748e4116487cfe0f7c11c03a568c4645c65",
-          "file": "longest-common-prefix.cpp",
+          "hash": "0e27d49968a9fdb0afa369730beee1cc1c8d6dbfa6b61dc89c41c56d9db243ac",
+          "file": "valid-palindrome-ii.cpp",
           "label": "C++"
         }
       },
@@ -1991,12 +2024,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "11.8 MB",
-          "runtimePct": 100,
-          "memoryPct": 65.56099999999999,
-          "ts": 1798159328000,
-          "submissionId": 2224275318
+          "runtime": "10 ms",
+          "memory": "26.9 MB",
+          "runtimePct": 23.211000000000006,
+          "memoryPct": 8.463300000000022,
+          "ts": 1798253162000,
+          "submissionId": 2224868151
         }
       ]
     }
@@ -2017,6 +2050,7 @@
     "2026-12-04": 1,
     "2026-12-06": 1,
     "2026-12-07": 3,
-    "2026-12-25": 3
+    "2026-12-25": 3,
+    "2026-12-26": 1
   }
 }
