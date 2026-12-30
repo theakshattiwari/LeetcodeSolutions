@@ -1771,6 +1771,38 @@
       ],
       "title": "Running Sum of 1d Array"
     },
+    "search-insert-position": {
+      "difficulty": "Easy",
+      "firstSolved": 1798619611000,
+      "id": "35",
+      "langs": {
+        "cpp": {
+          "file": "search-insert-position.cpp",
+          "hash": "9d0d26402eb5edcfb8cad85866f3a1807467cc4e4898f3415ba8289c013b97c4",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798619611000,
+      "path": "0035-search-insert-position",
+      "slug": "search-insert-position",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "13.7 MB",
+          "memoryPct": 27.708999999999975,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2228005090,
+          "ts": 1798619611000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "title": "Search Insert Position"
+    },
     "shuffle-the-array": {
       "difficulty": "Easy",
       "firstSolved": 1795284405000,
@@ -2206,22 +2238,23 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "search-insert-position": {
-      "id": "35",
-      "title": "Search Insert Position",
-      "slug": "search-insert-position",
-      "difficulty": "Easy",
+    "search-a-2d-matrix": {
+      "id": "74",
+      "title": "Search a 2D Matrix",
+      "slug": "search-a-2d-matrix",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Binary Search"
+        "Binary Search",
+        "Matrix"
       ],
-      "path": "0035-search-insert-position",
-      "firstSolved": 1798619611000,
-      "lastSolved": 1798619611000,
+      "path": "0074-search-a-2d-matrix",
+      "firstSolved": 1798620836000,
+      "lastSolved": 1798620836000,
       "langs": {
         "cpp": {
-          "hash": "9d0d26402eb5edcfb8cad85866f3a1807467cc4e4898f3415ba8289c013b97c4",
-          "file": "search-insert-position.cpp",
+          "hash": "510855180643c82aa05af1f47a44867066b132a7898e49e14231908244e72a9d",
+          "file": "search-a-2d-matrix.cpp",
           "label": "C++"
         }
       },
@@ -2230,11 +2263,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "13.7 MB",
+          "memory": "13.5 MB",
           "runtimePct": 100,
-          "memoryPct": 27.708999999999975,
-          "ts": 1798619611000,
-          "submissionId": 2228005090
+          "memoryPct": 5.714299999999984,
+          "ts": 1798620836000,
+          "submissionId": 2228017965
         }
       ]
     }
@@ -2258,6 +2291,6 @@
     "2026-12-25": 3,
     "2026-12-26": 1,
     "2026-12-27": 4,
-    "2026-12-30": 2
+    "2026-12-30": 3
   }
 }
