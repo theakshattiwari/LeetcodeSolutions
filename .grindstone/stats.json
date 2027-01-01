@@ -1932,6 +1932,38 @@
       ],
       "title": "Search in Rotated Sorted Array"
     },
+    "search-in-rotated-sorted-array-ii": {
+      "difficulty": "Medium",
+      "firstSolved": 1798784829000,
+      "id": "81",
+      "langs": {
+        "cpp": {
+          "file": "search-in-rotated-sorted-array-ii.cpp",
+          "hash": "4fdf5b93a18e340e132c99b22b432a5b1b97273baa91f441622cb5c6e8961ec3",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798784829000,
+      "path": "0081-search-in-rotated-sorted-array-ii",
+      "slug": "search-in-rotated-sorted-array-ii",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "18 MB",
+          "memoryPct": 9.953499999999995,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2229261843,
+          "ts": 1798784829000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "title": "Search in Rotated Sorted Array II"
+    },
     "search-insert-position": {
       "difficulty": "Easy",
       "firstSolved": 1798619611000,
@@ -2399,22 +2431,22 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "search-in-rotated-sorted-array-ii": {
-      "id": "81",
-      "title": "Search in Rotated Sorted Array II",
-      "slug": "search-in-rotated-sorted-array-ii",
+    "koko-eating-bananas": {
+      "id": "875",
+      "title": "Koko Eating Bananas",
+      "slug": "koko-eating-bananas",
       "difficulty": "Medium",
       "tags": [
         "Array",
         "Binary Search"
       ],
-      "path": "0081-search-in-rotated-sorted-array-ii",
-      "firstSolved": 1798784829000,
-      "lastSolved": 1798784829000,
+      "path": "0875-koko-eating-bananas",
+      "firstSolved": 1798788544000,
+      "lastSolved": 1798788544000,
       "langs": {
         "cpp": {
-          "hash": "4fdf5b93a18e340e132c99b22b432a5b1b97273baa91f441622cb5c6e8961ec3",
-          "file": "search-in-rotated-sorted-array-ii.cpp",
+          "hash": "46e162a35b43a754ab3fcbd349d2031938de5397e14f98b11c8008f1515ca124",
+          "file": "koko-eating-bananas.cpp",
           "label": "C++"
         }
       },
@@ -2422,12 +2454,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "18 MB",
-          "runtimePct": 100,
-          "memoryPct": 9.953499999999995,
-          "ts": 1798784829000,
-          "submissionId": 2229261843
+          "runtime": "6 ms",
+          "memory": "23 MB",
+          "runtimePct": 81.00030000000001,
+          "memoryPct": 51.12929999999998,
+          "ts": 1798788544000,
+          "submissionId": 2229296168
         }
       ]
     }
@@ -2453,6 +2485,6 @@
     "2026-12-27": 4,
     "2026-12-30": 4,
     "2026-12-31": 1,
-    "2027-01-01": 3
+    "2027-01-01": 4
   }
 }
