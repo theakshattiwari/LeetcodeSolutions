@@ -1836,6 +1836,38 @@
       ],
       "title": "Search a 2D Matrix"
     },
+    "search-in-rotated-sorted-array": {
+      "difficulty": "Medium",
+      "firstSolved": 1798720929000,
+      "id": "33",
+      "langs": {
+        "cpp": {
+          "file": "search-in-rotated-sorted-array.cpp",
+          "hash": "0285c7ea4db1d8e1b623fe987108a346691ebdf606ab73726568903adb1586b4",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798720929000,
+      "path": "0033-search-in-rotated-sorted-array",
+      "slug": "search-in-rotated-sorted-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "15.1 MB",
+          "memoryPct": 76.5141,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2228875117,
+          "ts": 1798720929000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "title": "Search in Rotated Sorted Array"
+    },
     "search-insert-position": {
       "difficulty": "Easy",
       "firstSolved": 1798619611000,
@@ -2303,22 +2335,22 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "search-in-rotated-sorted-array": {
-      "id": "33",
-      "title": "Search in Rotated Sorted Array",
-      "slug": "search-in-rotated-sorted-array",
+    "find-minimum-in-rotated-sorted-array": {
+      "id": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
       "difficulty": "Medium",
       "tags": [
         "Array",
         "Binary Search"
       ],
-      "path": "0033-search-in-rotated-sorted-array",
-      "firstSolved": 1798720929000,
-      "lastSolved": 1798720929000,
+      "path": "0153-find-minimum-in-rotated-sorted-array",
+      "firstSolved": 1798776890000,
+      "lastSolved": 1798776890000,
       "langs": {
         "cpp": {
-          "hash": "0285c7ea4db1d8e1b623fe987108a346691ebdf606ab73726568903adb1586b4",
-          "file": "search-in-rotated-sorted-array.cpp",
+          "hash": "63d0b34d6229970b113bdac35065d24593e5733bbca384fac292600e2d4348e3",
+          "file": "find-minimum-in-rotated-sorted-array.cpp",
           "label": "C++"
         }
       },
@@ -2327,11 +2359,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "15.1 MB",
+          "memory": "13.8 MB",
           "runtimePct": 100,
-          "memoryPct": 76.5141,
-          "ts": 1798720929000,
-          "submissionId": 2228875117
+          "memoryPct": 97.85650000000001,
+          "ts": 1798776890000,
+          "submissionId": 2229198546
         }
       ]
     }
@@ -2356,6 +2388,7 @@
     "2026-12-26": 1,
     "2026-12-27": 4,
     "2026-12-30": 4,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
   }
 }
